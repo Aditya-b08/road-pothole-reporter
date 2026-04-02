@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Road Pothole Reporter</string>
+    <string name="title_activity_main">Road Pothole Reporter</string>
+    <string name="package_name">com.roadpothole.reporter</string>
+    <string name="custom_url_scheme">com.roadpothole.reporter</string>
+</resources>

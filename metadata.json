@@ -1,0 +1,8 @@
+{
+  "name": "Road Pothole Reporter",
+  "description": "Report road potholes instantly to improve safety and infrastructure.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
